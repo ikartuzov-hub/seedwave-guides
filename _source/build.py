@@ -26,7 +26,7 @@ UI     = {  # единственное, что движок говорит от 
   "ru": {"lang": "Язык",    "theme": "Тема",   "igor": "Кто я — субсидии Мадейры"},
   "de": {"lang": "Sprache", "theme": "Design", "igor": "Wer ich bin — Madeira-Förderungen"},
 }
-PAGES = ["restauracao-madeira", "sieed-madeira", "cafe-digital-madeira"]
+PAGES = ["madeira-horeca", "restauracao-madeira", "sieed-madeira", "cafe-digital-madeira"]
 WHATSAPP = "https://whatsapp.com/channel/0029VbDHFF8K0IBiiqgMON2K"   # канал авизо; пусто → блок не рендерится
 HOME_OG  = f"{SITE}/og-home.png"
 NUMLOC   = {"pt": "pt-PT", "en": "en-GB", "es": "es-ES", "ru": "ru-RU", "de": "de-DE"}

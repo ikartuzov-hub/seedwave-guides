@@ -93,6 +93,51 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://apoios.seedwave.pt/cronologia/"/>
   </url>
   <url>
+    <loc>https://apoios.seedwave.pt/madeira-horeca/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://apoios.seedwave.pt/madeira-horeca/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://apoios.seedwave.pt/madeira-horeca/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://apoios.seedwave.pt/madeira-horeca/es/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://apoios.seedwave.pt/madeira-horeca/ru/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://apoios.seedwave.pt/madeira-horeca/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://apoios.seedwave.pt/madeira-horeca/"/>
+  </url>
+  <url>
+    <loc>https://apoios.seedwave.pt/madeira-horeca/en/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://apoios.seedwave.pt/madeira-horeca/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://apoios.seedwave.pt/madeira-horeca/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://apoios.seedwave.pt/madeira-horeca/es/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://apoios.seedwave.pt/madeira-horeca/ru/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://apoios.seedwave.pt/madeira-horeca/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://apoios.seedwave.pt/madeira-horeca/"/>
+  </url>
+  <url>
+    <loc>https://apoios.seedwave.pt/madeira-horeca/es/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://apoios.seedwave.pt/madeira-horeca/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://apoios.seedwave.pt/madeira-horeca/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://apoios.seedwave.pt/madeira-horeca/es/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://apoios.seedwave.pt/madeira-horeca/ru/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://apoios.seedwave.pt/madeira-horeca/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://apoios.seedwave.pt/madeira-horeca/"/>
+  </url>
+  <url>
+    <loc>https://apoios.seedwave.pt/madeira-horeca/ru/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://apoios.seedwave.pt/madeira-horeca/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://apoios.seedwave.pt/madeira-horeca/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://apoios.seedwave.pt/madeira-horeca/es/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://apoios.seedwave.pt/madeira-horeca/ru/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://apoios.seedwave.pt/madeira-horeca/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://apoios.seedwave.pt/madeira-horeca/"/>
+  </url>
+  <url>
+    <loc>https://apoios.seedwave.pt/madeira-horeca/de/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://apoios.seedwave.pt/madeira-horeca/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://apoios.seedwave.pt/madeira-horeca/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://apoios.seedwave.pt/madeira-horeca/es/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://apoios.seedwave.pt/madeira-horeca/ru/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://apoios.seedwave.pt/madeira-horeca/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://apoios.seedwave.pt/madeira-horeca/"/>
+  </url>
+  <url>
     <loc>https://apoios.seedwave.pt/restauracao-madeira/</loc>
     <xhtml:link rel="alternate" hreflang="pt-PT" href="https://apoios.seedwave.pt/restauracao-madeira/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://apoios.seedwave.pt/restauracao-madeira/en/"/>
