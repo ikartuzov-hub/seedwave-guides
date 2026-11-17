@@ -1,35 +1,35 @@
 {
   "source": "https://dados.gov.pt/api/1/datasets/r/dc5d0543-6e01-4f7e-8709-bf3815812a08",
   "license": "Domínio Público (dados.gov.pt / IMPIC)",
-  "total_records_pt": 204712,
-  "madeira_records": 4756,
-  "madeira_construction": 230,
-  "sum_madeira_eur": 735800106.23,
-  "sum_construction_eur": 149943045.69,
+  "total_records_pt": 212812,
+  "madeira_records": 5057,
+  "madeira_construction": 247,
+  "sum_madeira_eur": 747862300.57,
+  "sum_construction_eur": 151520341.39,
   "by_tipo_contrato": [
     [
       "['Aquisição de bens móveis']",
-      2669
+      2797
     ],
     [
       "['Aquisição de serviços']",
-      1750
+      1893
     ],
     [
       "['Empreitadas de obras públicas']",
-      228
+      247
     ],
     [
       "['Aquisição de bens móveis', 'Aquisição de serviços']",
-      56
+      63
     ],
     [
       "['Locação de bens móveis']",
-      37
+      40
     ],
     [
       "['Outros']",
-      8
+      9
     ],
     [
       "['Concessão de serviços públicos']",
@@ -47,35 +47,35 @@
   "by_tipo_procedimento": [
     [
       "Ajuste Direto Regime Geral",
-      1483
+      1600
     ],
     [
       "Consulta Prévia",
-      1347
+      1437
     ],
     [
       "Concurso público",
-      962
+      1006
     ],
     [
       "Ao abrigo de acordo-quadro (art.º 259.º)",
-      450
+      457
     ],
     [
       "Ao abrigo de acordo-quadro (art.º 258.º)",
-      279
+      292
     ],
     [
       "Contratação excluída II",
-      202
+      229
+    ],
+    [
+      "Concurso limitado por prévia qualificação",
+      13
     ],
     [
       "Ajuste direto simplificado ao abrigo da Lei n.º 30/2021, de ",
       13
-    ],
-    [
-      "Concurso limitado por prévia qualificação",
-      12
     ],
     [
       "Consulta Prévia Simplificada",
@@ -83,211 +83,211 @@
     ],
     [
       "Setores especiais – isenção parte II",
-      2
+      4
     ]
   ],
   "top_contractors_by_value": [
     [
-      "510287433 - Gáslink Gás Natural S.A.",
+      "{'nifEntContrato': '510287433', 'descEntContrato': 'Gáslink Gás Natural S.A.', 'codPaisEntContrato': 'PRT', 'NUTsCod': N",
       137543616.0
     ],
     [
-      "503103616 - Galp Gás Natural S.A.",
+      "{'nifEntContrato': '503103616', 'descEntContrato': 'Galp Gás Natural S.A.', 'codPaisEntContrato': 'PRT', 'NUTsCod': None",
       137543616.0
     ],
     [
-      "512029393 - SATA Internacional - Azores Airlines, S.A.",
+      "{'nifEntContrato': '500278725', 'descEntContrato': 'TAP PORTUGAL', 'codPaisEntContrato': 'PRT', 'NUTsCod': 'PT1A0', 'NUT",
       62499722.0
     ],
     [
-      "500278725 - TAP PORTUGAL",
+      "{'nifEntContrato': '512029393', 'descEntContrato': 'SATA Internacional - Azores Airlines, S.A.', 'codPaisEntContrato': '",
       62499722.0
     ],
     [
-      "509770118 - ASCENDI IGI, INOVAÇAO E GESTAO DE INFRA-ESTRUTURAS, S.A.",
+      "{'nifEntContrato': '508677467', 'descEntContrato': 'ASCENDI - SERVIÇOS DE ASSESSORIA, GESTÃO E OPERAÇÃO, S.A.', 'codPais",
       46950000.0
     ],
     [
-      "518007030 - Horizon Infra Core, Unipessoal, Lda.",
+      "{'nifEntContrato': '518007030', 'descEntContrato': 'Horizon Infra Core, Unipessoal, Lda.', 'codPaisEntContrato': 'PRT', ",
       46950000.0
     ],
     [
-      "508677467 - ASCENDI - SERVIÇOS DE ASSESSORIA, GESTÃO E OPERAÇÃO, S.A.",
+      "{'nifEntContrato': '509770118', 'descEntContrato': 'ASCENDI IGI, INOVAÇAO E GESTAO DE INFRA-ESTRUTURAS, S.A.', 'codPaisE",
       46950000.0
     ],
     [
-      "511099177 - Tecnovia Madeira, Sociedade de Empreitadas SA",
+      "{'nifEntContrato': '511099177', 'descEntContrato': 'Tecnovia Madeira, Sociedade de Empreitadas SA', 'codPaisEntContrato'",
       37641743.18
     ],
     [
-      "511023723 - AFAVIAS - Engenharia e Construções, S.A.",
-      34328442.11
+      "{'nifEntContrato': '511023723', 'descEntContrato': 'AFAVIAS - Engenharia e Construções, S.A.', 'codPaisEntContrato': 'PR",
+      34559997.35
     ],
     [
-      "511143834 - Farrobo, Soc. de Construções, S.A.",
+      "{'nifEntContrato': '511143834', 'descEntContrato': 'Farrobo, Soc. de Construções, S.A.', 'codPaisEntContrato': 'PRT', 'N",
       28997000.0
     ],
     [
-      "511283806 - SOCICORREIA - ENGENHARIA, S.A.",
+      "{'nifEntContrato': '511283806', 'descEntContrato': 'SOCICORREIA - ENGENHARIA, S.A.', 'codPaisEntContrato': 'PRT', 'NUTsC",
       17582999.96
     ],
     [
-      "511023928 - Saúl &amp; Filhos, Lda",
-      17167192.66
+      "{'nifEntContrato': '511023928', 'descEntContrato': 'Saúl & Filhos, Lda', 'codPaisEntContrato': 'PRT', 'NUTsCod': 'PT300'",
+      17206922.26
     ],
     [
-      "500246963 - Repsol Portuguesa Ldª",
+      "{'nifEntContrato': '500246963', 'descEntContrato': 'Repsol Portuguesa Ldª', 'codPaisEntContrato': 'PRT', 'NUTsCod': 'PT1",
       16406838.0
     ],
     [
-      "511104642 - RIM - Engenharia e Construções, SA",
+      "{'nifEntContrato': '511104642', 'descEntContrato': 'RIM - Engenharia e Construções, SA', 'codPaisEntContrato': 'PRT', 'N",
       16051591.28
     ],
     [
-      "503160300 - NOVA EXPRESSÃO- Planeamento de Meios e Publicidade , S.A.",
+      "{'nifEntContrato': '503160300', 'descEntContrato': 'NOVA EXPRESSÃO- Planeamento de Meios e Publicidade , S.A.', 'codPais",
       12205200.0
     ],
     [
-      "- - Making Science Digital Marketing, SL",
+      "{'nifEntContrato': '-', 'descEntContrato': 'Making Science Digital Marketing, SL', 'codPaisEntContrato': 'ESP', 'NUTsCod",
       12205200.0
     ],
     [
-      "500097488 - Teixeira Duarte - Engenharia e Construções, S.A.",
+      "{'nifEntContrato': '500097488', 'descEntContrato': 'Teixeira Duarte - Engenharia e Construções, S.A.', 'codPaisEntContra",
       8745893.77
     ],
     [
-      "511228066 - SERLIMAWASH LAVANDARIA INDUSTRIAL, S.A.",
+      "{'nifEntContrato': '511228066', 'descEntContrato': 'SERLIMAWASH LAVANDARIA INDUSTRIAL, S.A.', 'codPaisEntContrato': 'PRT",
       8187254.02
     ],
     [
-      "511035896 - JOSÉ AVELINO PINTO, CONSTRUÇÃO E ENGENHARIA, S.A.",
+      "{'nifEntContrato': '511035896', 'descEntContrato': 'JOSÉ AVELINO PINTO, CONSTRUÇÃO E ENGENHARIA, S.A.', 'codPaisEntContr",
       6954738.95
     ],
     [
-      "517646684 - Teixeira Duarte - Madeira, S.A.",
+      "{'nifEntContrato': '517646684', 'descEntContrato': 'Teixeira Duarte - Madeira, S.A.', 'codPaisEntContrato': 'PRT', 'NUTs",
       5044999.98
     ],
     [
-      "515036773 - GRADUALPARALLEL - LDA",
-      4963035.1
+      "{'nifEntContrato': '515036773', 'descEntContrato': 'GRADUALPARALLEL - LDA', 'codPaisEntContrato': 'PRT', 'NUTsCod': 'PT3",
+      4985684.04
     ],
     [
-      "500221103 - Porto Editora, S.A.",
-      4640538.77
+      "{'nifEntContrato': '500221103', 'descEntContrato': 'Porto Editora, S.A.', 'codPaisEntContrato': 'PRT', 'NUTsCod': 'PT11A",
+      4653072.5
     ],
     [
-      "507979168 - PAYPAYUE - Instituição de Pagamento, Unipessoal Lda",
+      "{'nifEntContrato': '507979168', 'descEntContrato': 'PAYPAYUE - Instituição de Pagamento, Unipessoal Lda', 'codPaisEntCon",
       4508348.0
     ],
     [
-      "500031975 - Hitachi Energy Portugal, S.A.",
+      "{'nifEntContrato': '500031975', 'descEntContrato': 'Hitachi Energy Portugal, S.A.', 'codPaisEntContrato': 'PRT', 'NUTsCo",
       4485147.94
     ],
     [
-      "501721037 - IMI - Imagens Médicas Integradas, S.A.",
+      "{'nifEntContrato': '501721037', 'descEntContrato': 'IMI - Imagens Médicas Integradas, S.A.', 'codPaisEntContrato': 'PRT'",
       4104930.0
     ]
   ],
   "top_construction_by_value": [
     [
-      "511099177 - Tecnovia Madeira, Sociedade de Empreitadas SA",
+      "{'nifEntContrato': '511099177', 'descEntContrato': 'Tecnovia Madeira, Sociedade de Empreitadas SA', 'codPaisEntContrato'",
       37513654.68
     ],
     [
-      "511023723 - AFAVIAS - Engenharia e Construções, S.A.",
-      34309702.06
+      "{'nifEntContrato': '511023723', 'descEntContrato': 'AFAVIAS - Engenharia e Construções, S.A.', 'codPaisEntContrato': 'PR",
+      34541257.3
     ],
     [
-      "511143834 - Farrobo, Soc. de Construções, S.A.",
+      "{'nifEntContrato': '511143834', 'descEntContrato': 'Farrobo, Soc. de Construções, S.A.', 'codPaisEntContrato': 'PRT', 'N",
       28997000.0
     ],
     [
-      "511283806 - SOCICORREIA - ENGENHARIA, S.A.",
+      "{'nifEntContrato': '511283806', 'descEntContrato': 'SOCICORREIA - ENGENHARIA, S.A.', 'codPaisEntContrato': 'PRT', 'NUTsC",
       17582999.96
     ],
     [
-      "511023928 - Saúl &amp; Filhos, Lda",
-      17118792.11
-    ],
-    [
-      "511104642 - RIM - Engenharia e Construções, SA",
+      "{'nifEntContrato': '511104642', 'descEntContrato': 'RIM - Engenharia e Construções, SA', 'codPaisEntContrato': 'PRT', 'N",
       16051591.28
     ],
     [
-      "500097488 - Teixeira Duarte - Engenharia e Construções, S.A.",
+      "{'nifEntContrato': '511023928', 'descEntContrato': 'Saúl & Filhos, Lda', 'codPaisEntContrato': 'PRT', 'NUTsCod': 'PT300'",
+      15965189.36
+    ],
+    [
+      "{'nifEntContrato': '500097488', 'descEntContrato': 'Teixeira Duarte - Engenharia e Construções, S.A.', 'codPaisEntContra",
       8714999.98
     ],
     [
-      "511035896 - JOSÉ AVELINO PINTO, CONSTRUÇÃO E ENGENHARIA, S.A.",
+      "{'nifEntContrato': '511035896', 'descEntContrato': 'JOSÉ AVELINO PINTO, CONSTRUÇÃO E ENGENHARIA, S.A.', 'codPaisEntContr",
       6732838.95
     ],
     [
-      "517646684 - Teixeira Duarte - Madeira, S.A.",
+      "{'nifEntContrato': '517646684', 'descEntContrato': 'Teixeira Duarte - Madeira, S.A.', 'codPaisEntContrato': 'PRT', 'NUTs",
       5044999.98
     ],
     [
-      "515036773 - GRADUALPARALLEL - LDA",
+      "{'nifEntContrato': '515036773', 'descEntContrato': 'GRADUALPARALLEL - LDA', 'codPaisEntContrato': 'PRT', 'NUTsCod': 'PT3",
       4963035.1
     ],
     [
-      "511023723 - \t AFAVIAS - Engenharia e Construções, S.A",
+      "{'nifEntContrato': '511023723', 'descEntContrato': '\\t AFAVIAS - Engenharia e Construções, S.A', 'codPaisEntContrato': '",
       3750000.0
     ],
     [
-      "511099177 - TECNOVIA - MADEIRA, SOCIEDADE DE EMPREITADAS, S.A.",
+      "{'nifEntContrato': '511099177', 'descEntContrato': 'TECNOVIA - MADEIRA, SOCIEDADE DE EMPREITADAS, S.A.', 'codPaisEntCont",
       3391000.0
     ],
     [
-      "511237219 - Tecnaco - Técnicos de Construção, S.A.",
-      3146582.87
+      "{'nifEntContrato': '511237219', 'descEntContrato': 'Tecnaco - Técnicos de Construção, S.A.', 'codPaisEntContrato': 'PRT'",
+      3192908.14
     ],
     [
-      "511143834 - FARROBO, Sociedade de Construções, S. A",
+      "{'nifEntContrato': '511143834', 'descEntContrato': 'FARROBO, Sociedade de Construções, S. A', 'codPaisEntContrato': 'PRT",
       2146036.08
     ],
     [
-      "515662712 - FLAMINGOBALCONY ENGENHARIA E CONSTRUÇÕES LDA",
+      "{'nifEntContrato': '515662712', 'descEntContrato': 'FLAMINGOBALCONY ENGENHARIA E CONSTRUÇÕES LDA', 'codPaisEntContrato':",
       1950350.0
     ],
     [
-      "511270810 - Ideiaporta-Construção Civil e Obras Públicas, Lda",
+      "{'nifEntContrato': '511270810', 'descEntContrato': 'Ideiaporta-Construção Civil e Obras Públicas, Lda', 'codPaisEntContr",
       1873038.97
     ],
     [
-      "511265794 - Gomes &amp; Corte Construções Unipessoal, Lda",
-      1688738.0
+      "{'nifEntContrato': '511265794', 'descEntContrato': 'Gomes & Corte Construções Unipessoal, Lda', 'codPaisEntContrato': 'P",
+      1736014.97
     ],
     [
-      "980098823 - DRAVO, S.A.",
+      "{'nifEntContrato': '511031181', 'descEntContrato': 'Sales, Faria & Andrade- Sociedade de Construções Ldª', 'codPaisEntCo",
+      1677142.34
+    ],
+    [
+      "{'nifEntContrato': '980098823', 'descEntContrato': 'DRAVO, S.A.', 'codPaisEntContrato': 'PRT', 'NUTsCod': None, 'NUTsDes",
       1676000.0
     ],
     [
-      "515662712 - Flamingobalcony Engenharia e Construções, Lda",
+      "{'nifEntContrato': '515662712', 'descEntContrato': 'Flamingobalcony Engenharia e Construções, Lda', 'codPaisEntContrato'",
       1480000.04
     ],
     [
-      "511123159 - Obracentimetro - Construção Civil, Lda.",
-      1359309.55
+      "{'nifEntContrato': '511123159', 'descEntContrato': 'Obracentimetro - Construção Civil, Lda.', 'codPaisEntContrato': 'PRT",
+      1458540.4
     ],
     [
-      "510758070 - AMYDRA CONSTRUÇÕES LDA.",
+      "{'nifEntContrato': '515346993', 'descEntContrato': 'TRAÇOS HISTÓRICOS - UNIPESSOAL LDA', 'codPaisEntContrato': 'PRT', 'N",
+      1359447.5
+    ],
+    [
+      "{'nifEntContrato': '510758070', 'descEntContrato': 'AMYDRA CONSTRUÇÕES LDA.', 'codPaisEntContrato': 'PRT', 'NUTsCod': 'P",
       1280847.37
     ],
     [
-      "511011202 - ERUMAD - Engenharia e Reabilitação Urbana, Lda",
+      "{'nifEntContrato': '511011202', 'descEntContrato': 'ERUMAD - Engenharia e Reabilitação Urbana, Lda', 'codPaisEntContrato",
       1224018.58
     ],
     [
-      "515346993 - TRAÇOS HISTÓRICOS - UNIPESSOAL LDA",
-      1151947.5
-    ],
-    [
-      "511202377 - MANUEL CANADA CONSTRUÇÕES, LDA",
+      "{'nifEntContrato': '511202377', 'descEntContrato': 'MANUEL CANADA CONSTRUÇÕES, LDA', 'codPaisEntContrato': 'PRT', 'NUTsC",
       1095660.0
-    ],
-    [
-      "517322846 - TREEFOR Engenharia Lda.",
-      958411.5
     ]
   ]
 }
