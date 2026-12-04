@@ -1,27 +1,27 @@
 {
   "source": "https://dados.gov.pt/api/1/datasets/r/dc5d0543-6e01-4f7e-8709-bf3815812a08",
   "license": "Domínio Público (dados.gov.pt / IMPIC)",
-  "total_records_pt": 212812,
-  "madeira_records": 5057,
-  "madeira_construction": 247,
-  "sum_madeira_eur": 747862300.57,
-  "sum_construction_eur": 151520341.39,
+  "total_records_pt": 222911,
+  "madeira_records": 5320,
+  "madeira_construction": 261,
+  "sum_madeira_eur": 776296114.49,
+  "sum_construction_eur": 160089687.47,
   "by_tipo_contrato": [
     [
       "['Aquisição de bens móveis']",
-      2797
+      2920
     ],
     [
       "['Aquisição de serviços']",
-      1893
+      2010
     ],
     [
       "['Empreitadas de obras públicas']",
-      247
+      261
     ],
     [
       "['Aquisição de bens móveis', 'Aquisição de serviços']",
-      63
+      71
     ],
     [
       "['Locação de bens móveis']",
@@ -33,7 +33,7 @@
     ],
     [
       "['Concessão de serviços públicos']",
-      5
+      6
     ],
     [
       "['Concessão de obras públicas']",
@@ -47,31 +47,31 @@
   "by_tipo_procedimento": [
     [
       "Ajuste Direto Regime Geral",
-      1600
+      1716
     ],
     [
       "Consulta Prévia",
-      1437
+      1492
     ],
     [
       "Concurso público",
-      1006
+      1059
     ],
     [
       "Ao abrigo de acordo-quadro (art.º 259.º)",
-      457
+      460
     ],
     [
       "Ao abrigo de acordo-quadro (art.º 258.º)",
-      292
+      302
     ],
     [
       "Contratação excluída II",
-      229
+      254
     ],
     [
       "Concurso limitado por prévia qualificação",
-      13
+      14
     ],
     [
       "Ajuste direto simplificado ao abrigo da Lei n.º 30/2021, de ",
@@ -104,7 +104,7 @@
       62499722.0
     ],
     [
-      "{'nifEntContrato': '508677467', 'descEntContrato': 'ASCENDI - SERVIÇOS DE ASSESSORIA, GESTÃO E OPERAÇÃO, S.A.', 'codPais",
+      "{'nifEntContrato': '509770118', 'descEntContrato': 'ASCENDI IGI, INOVAÇAO E GESTAO DE INFRA-ESTRUTURAS, S.A.', 'codPaisE",
       46950000.0
     ],
     [
@@ -112,16 +112,16 @@
       46950000.0
     ],
     [
-      "{'nifEntContrato': '509770118', 'descEntContrato': 'ASCENDI IGI, INOVAÇAO E GESTAO DE INFRA-ESTRUTURAS, S.A.', 'codPaisE",
+      "{'nifEntContrato': '508677467', 'descEntContrato': 'ASCENDI - SERVIÇOS DE ASSESSORIA, GESTÃO E OPERAÇÃO, S.A.', 'codPais",
       46950000.0
     ],
     [
       "{'nifEntContrato': '511099177', 'descEntContrato': 'Tecnovia Madeira, Sociedade de Empreitadas SA', 'codPaisEntContrato'",
-      37641743.18
+      39295493.21
     ],
     [
       "{'nifEntContrato': '511023723', 'descEntContrato': 'AFAVIAS - Engenharia e Construções, S.A.', 'codPaisEntContrato': 'PR",
-      34559997.35
+      35999997.35
     ],
     [
       "{'nifEntContrato': '511143834', 'descEntContrato': 'Farrobo, Soc. de Construções, S.A.', 'codPaisEntContrato': 'PRT', 'N",
@@ -172,6 +172,10 @@
       4985684.04
     ],
     [
+      "{'nifEntContrato': '511035896', 'descEntContrato': 'José Avelino Pinto - Construção & Engenharia, S.A.', 'codPaisEntCont",
+      4898624.33
+    ],
+    [
       "{'nifEntContrato': '500221103', 'descEntContrato': 'Porto Editora, S.A.', 'codPaisEntContrato': 'PRT', 'NUTsCod': 'PT11A",
       4653072.5
     ],
@@ -182,20 +186,16 @@
     [
       "{'nifEntContrato': '500031975', 'descEntContrato': 'Hitachi Energy Portugal, S.A.', 'codPaisEntContrato': 'PRT', 'NUTsCo",
       4485147.94
-    ],
-    [
-      "{'nifEntContrato': '501721037', 'descEntContrato': 'IMI - Imagens Médicas Integradas, S.A.', 'codPaisEntContrato': 'PRT'",
-      4104930.0
     ]
   ],
   "top_construction_by_value": [
     [
       "{'nifEntContrato': '511099177', 'descEntContrato': 'Tecnovia Madeira, Sociedade de Empreitadas SA', 'codPaisEntContrato'",
-      37513654.68
+      38900654.71
     ],
     [
       "{'nifEntContrato': '511023723', 'descEntContrato': 'AFAVIAS - Engenharia e Construções, S.A.', 'codPaisEntContrato': 'PR",
-      34541257.3
+      35981257.3
     ],
     [
       "{'nifEntContrato': '511143834', 'descEntContrato': 'Farrobo, Soc. de Construções, S.A.', 'codPaisEntContrato': 'PRT', 'N",
@@ -230,16 +230,20 @@
       4963035.1
     ],
     [
+      "{'nifEntContrato': '511035896', 'descEntContrato': 'José Avelino Pinto - Construção & Engenharia, S.A.', 'codPaisEntCont",
+      4898624.33
+    ],
+    [
       "{'nifEntContrato': '511023723', 'descEntContrato': '\\t AFAVIAS - Engenharia e Construções, S.A', 'codPaisEntContrato': '",
       3750000.0
     ],
     [
-      "{'nifEntContrato': '511099177', 'descEntContrato': 'TECNOVIA - MADEIRA, SOCIEDADE DE EMPREITADAS, S.A.', 'codPaisEntCont",
-      3391000.0
+      "{'nifEntContrato': '511237219', 'descEntContrato': 'Tecnaco - Técnicos de Construção, S.A.', 'codPaisEntContrato': 'PRT'",
+      3469113.59
     ],
     [
-      "{'nifEntContrato': '511237219', 'descEntContrato': 'Tecnaco - Técnicos de Construção, S.A.', 'codPaisEntContrato': 'PRT'",
-      3192908.14
+      "{'nifEntContrato': '511099177', 'descEntContrato': 'TECNOVIA - MADEIRA, SOCIEDADE DE EMPREITADAS, S.A.', 'codPaisEntCont",
+      3391000.0
     ],
     [
       "{'nifEntContrato': '511143834', 'descEntContrato': 'FARROBO, Sociedade de Construções, S. A', 'codPaisEntContrato': 'PRT",
@@ -259,7 +263,7 @@
     ],
     [
       "{'nifEntContrato': '511031181', 'descEntContrato': 'Sales, Faria & Andrade- Sociedade de Construções Ldª', 'codPaisEntCo",
-      1677142.34
+      1700069.93
     ],
     [
       "{'nifEntContrato': '980098823', 'descEntContrato': 'DRAVO, S.A.', 'codPaisEntContrato': 'PRT', 'NUTsCod': None, 'NUTsDes",
@@ -274,20 +278,16 @@
       1458540.4
     ],
     [
+      "{'nifEntContrato': '511202377', 'descEntContrato': 'MANUEL CANADA CONSTRUÇÕES, LDA', 'codPaisEntContrato': 'PRT', 'NUTsC",
+      1422160.0
+    ],
+    [
       "{'nifEntContrato': '515346993', 'descEntContrato': 'TRAÇOS HISTÓRICOS - UNIPESSOAL LDA', 'codPaisEntContrato': 'PRT', 'N",
       1359447.5
     ],
     [
       "{'nifEntContrato': '510758070', 'descEntContrato': 'AMYDRA CONSTRUÇÕES LDA.', 'codPaisEntContrato': 'PRT', 'NUTsCod': 'P",
       1280847.37
-    ],
-    [
-      "{'nifEntContrato': '511011202', 'descEntContrato': 'ERUMAD - Engenharia e Reabilitação Urbana, Lda', 'codPaisEntContrato",
-      1224018.58
-    ],
-    [
-      "{'nifEntContrato': '511202377', 'descEntContrato': 'MANUEL CANADA CONSTRUÇÕES, LDA', 'codPaisEntContrato': 'PRT', 'NUTsC",
-      1095660.0
     ]
   ]
 }
