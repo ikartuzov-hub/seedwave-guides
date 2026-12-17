@@ -1,35 +1,35 @@
 {
   "source": "https://dados.gov.pt/api/1/datasets/r/dc5d0543-6e01-4f7e-8709-bf3815812a08",
   "license": "Domínio Público (dados.gov.pt / IMPIC)",
-  "total_records_pt": 222911,
-  "madeira_records": 5320,
-  "madeira_construction": 261,
-  "sum_madeira_eur": 776296114.49,
-  "sum_construction_eur": 160089687.47,
+  "total_records_pt": 232626,
+  "madeira_records": 5630,
+  "madeira_construction": 278,
+  "sum_madeira_eur": 801644199.87,
+  "sum_construction_eur": 172821918.35,
   "by_tipo_contrato": [
     [
       "['Aquisição de bens móveis']",
-      2920
+      3087
     ],
     [
       "['Aquisição de serviços']",
-      2010
+      2128
     ],
     [
       "['Empreitadas de obras públicas']",
-      261
+      278
     ],
     [
       "['Aquisição de bens móveis', 'Aquisição de serviços']",
-      71
+      72
     ],
     [
       "['Locação de bens móveis']",
-      40
+      46
     ],
     [
       "['Outros']",
-      9
+      10
     ],
     [
       "['Concessão de serviços públicos']",
@@ -47,27 +47,27 @@
   "by_tipo_procedimento": [
     [
       "Ajuste Direto Regime Geral",
-      1716
+      1833
     ],
     [
       "Consulta Prévia",
-      1492
+      1569
     ],
     [
       "Concurso público",
-      1059
+      1131
     ],
     [
       "Ao abrigo de acordo-quadro (art.º 259.º)",
-      460
+      466
     ],
     [
       "Ao abrigo de acordo-quadro (art.º 258.º)",
-      302
+      327
     ],
     [
       "Contratação excluída II",
-      254
+      264
     ],
     [
       "Concurso limitado por prévia qualificação",
@@ -78,11 +78,11 @@
       13
     ],
     [
-      "Consulta Prévia Simplificada",
-      4
+      "Setores especiais – isenção parte II",
+      7
     ],
     [
-      "Setores especiais – isenção parte II",
+      "Consulta Prévia Simplificada",
       4
     ]
   ],
@@ -108,11 +108,11 @@
       46950000.0
     ],
     [
-      "{'nifEntContrato': '518007030', 'descEntContrato': 'Horizon Infra Core, Unipessoal, Lda.', 'codPaisEntContrato': 'PRT', ",
+      "{'nifEntContrato': '508677467', 'descEntContrato': 'ASCENDI - SERVIÇOS DE ASSESSORIA, GESTÃO E OPERAÇÃO, S.A.', 'codPais",
       46950000.0
     ],
     [
-      "{'nifEntContrato': '508677467', 'descEntContrato': 'ASCENDI - SERVIÇOS DE ASSESSORIA, GESTÃO E OPERAÇÃO, S.A.', 'codPais",
+      "{'nifEntContrato': '518007030', 'descEntContrato': 'Horizon Infra Core, Unipessoal, Lda.', 'codPaisEntContrato': 'PRT', ",
       46950000.0
     ],
     [
@@ -121,7 +121,7 @@
     ],
     [
       "{'nifEntContrato': '511023723', 'descEntContrato': 'AFAVIAS - Engenharia e Construções, S.A.', 'codPaisEntContrato': 'PR",
-      35999997.35
+      36289431.03
     ],
     [
       "{'nifEntContrato': '511143834', 'descEntContrato': 'Farrobo, Soc. de Construções, S.A.', 'codPaisEntContrato': 'PRT', 'N",
@@ -152,6 +152,10 @@
       12205200.0
     ],
     [
+      "{'nifEntContrato': '511035896', 'descEntContrato': 'José Avelino Pinto - Construção & Engenharia, S.A.', 'codPaisEntCont",
+      11401067.3
+    ],
+    [
       "{'nifEntContrato': '500097488', 'descEntContrato': 'Teixeira Duarte - Engenharia e Construções, S.A.', 'codPaisEntContra",
       8745893.77
     ],
@@ -169,11 +173,7 @@
     ],
     [
       "{'nifEntContrato': '515036773', 'descEntContrato': 'GRADUALPARALLEL - LDA', 'codPaisEntContrato': 'PRT', 'NUTsCod': 'PT3",
-      4985684.04
-    ],
-    [
-      "{'nifEntContrato': '511035896', 'descEntContrato': 'José Avelino Pinto - Construção & Engenharia, S.A.', 'codPaisEntCont",
-      4898624.33
+      5022678.78
     ],
     [
       "{'nifEntContrato': '500221103', 'descEntContrato': 'Porto Editora, S.A.', 'codPaisEntContrato': 'PRT', 'NUTsCod': 'PT11A",
@@ -195,7 +195,7 @@
     ],
     [
       "{'nifEntContrato': '511023723', 'descEntContrato': 'AFAVIAS - Engenharia e Construções, S.A.', 'codPaisEntContrato': 'PR",
-      35981257.3
+      36242918.99
     ],
     [
       "{'nifEntContrato': '511143834', 'descEntContrato': 'Farrobo, Soc. de Construções, S.A.', 'codPaisEntContrato': 'PRT', 'N",
@@ -214,6 +214,10 @@
       15965189.36
     ],
     [
+      "{'nifEntContrato': '511035896', 'descEntContrato': 'José Avelino Pinto - Construção & Engenharia, S.A.', 'codPaisEntCont",
+      11401067.3
+    ],
+    [
       "{'nifEntContrato': '500097488', 'descEntContrato': 'Teixeira Duarte - Engenharia e Construções, S.A.', 'codPaisEntContra",
       8714999.98
     ],
@@ -227,19 +231,19 @@
     ],
     [
       "{'nifEntContrato': '515036773', 'descEntContrato': 'GRADUALPARALLEL - LDA', 'codPaisEntContrato': 'PRT', 'NUTsCod': 'PT3",
-      4963035.1
-    ],
-    [
-      "{'nifEntContrato': '511035896', 'descEntContrato': 'José Avelino Pinto - Construção & Engenharia, S.A.', 'codPaisEntCont",
-      4898624.33
+      5000029.84
     ],
     [
       "{'nifEntContrato': '511023723', 'descEntContrato': '\\t AFAVIAS - Engenharia e Construções, S.A', 'codPaisEntContrato': '",
       3750000.0
     ],
     [
+      "{'nifEntContrato': '515662712', 'descEntContrato': 'Flamingobalcony, Engenharia e Construções, Lda', 'codPaisEntContrato",
+      3727768.8
+    ],
+    [
       "{'nifEntContrato': '511237219', 'descEntContrato': 'Tecnaco - Técnicos de Construção, S.A.', 'codPaisEntContrato': 'PRT'",
-      3469113.59
+      3588665.78
     ],
     [
       "{'nifEntContrato': '511099177', 'descEntContrato': 'TECNOVIA - MADEIRA, SOCIEDADE DE EMPREITADAS, S.A.', 'codPaisEntCont",
@@ -259,35 +263,31 @@
     ],
     [
       "{'nifEntContrato': '511265794', 'descEntContrato': 'Gomes & Corte Construções Unipessoal, Lda', 'codPaisEntContrato': 'P",
-      1736014.97
+      1860994.97
     ],
     [
       "{'nifEntContrato': '511031181', 'descEntContrato': 'Sales, Faria & Andrade- Sociedade de Construções Ldª', 'codPaisEntCo",
       1700069.93
     ],
     [
+      "{'nifEntContrato': '511123159', 'descEntContrato': 'Obracentimetro - Construção Civil, Lda.', 'codPaisEntContrato': 'PRT",
+      1696586.41
+    ],
+    [
       "{'nifEntContrato': '980098823', 'descEntContrato': 'DRAVO, S.A.', 'codPaisEntContrato': 'PRT', 'NUTsCod': None, 'NUTsDes",
       1676000.0
     ],
     [
+      "{'nifEntContrato': '511202377', 'descEntContrato': 'MANUEL CANADA CONSTRUÇÕES, LDA', 'codPaisEntContrato': 'PRT', 'NUTsC",
+      1533660.0
+    ],
+    [
+      "{'nifEntContrato': '516887971', 'descEntContrato': 'Alçado Direito - Engenharia & Reabilitação, Lda.', 'codPaisEntContra",
+      1484787.4
+    ],
+    [
       "{'nifEntContrato': '515662712', 'descEntContrato': 'Flamingobalcony Engenharia e Construções, Lda', 'codPaisEntContrato'",
       1480000.04
-    ],
-    [
-      "{'nifEntContrato': '511123159', 'descEntContrato': 'Obracentimetro - Construção Civil, Lda.', 'codPaisEntContrato': 'PRT",
-      1458540.4
-    ],
-    [
-      "{'nifEntContrato': '511202377', 'descEntContrato': 'MANUEL CANADA CONSTRUÇÕES, LDA', 'codPaisEntContrato': 'PRT', 'NUTsC",
-      1422160.0
-    ],
-    [
-      "{'nifEntContrato': '515346993', 'descEntContrato': 'TRAÇOS HISTÓRICOS - UNIPESSOAL LDA', 'codPaisEntContrato': 'PRT', 'N",
-      1359447.5
-    ],
-    [
-      "{'nifEntContrato': '510758070', 'descEntContrato': 'AMYDRA CONSTRUÇÕES LDA.', 'codPaisEntContrato': 'PRT', 'NUTsCod': 'P",
-      1280847.37
     ]
   ]
 }
