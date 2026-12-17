@@ -128,6 +128,13 @@ def tl_url(lang):
     return f"{SITE}/{TIMELINE_SLUG}/" if lang == LANGS[0] else f"{SITE}/{TIMELINE_SLUG}/{lang}/"
 
 
+def op_link(path, lang):
+    """Ссылка открытого окна: внешняя (Табло) — с языком, внутренняя — как local()."""
+    if path.startswith("http"):
+        return path.replace("{lang}", "" if lang == LANGS[0] else lang + "/")
+    return local(path, lang)
+
+
 def local(path, lang):
     """Внутренняя ссылка серии на язык страницы."""
     if lang == LANGS[0]:
@@ -194,12 +201,44 @@ def home_url(lang):
     return f"{SITE}/" if lang == LANGS[0] else f"{SITE}/{lang}/"
 
 
+PAINEL_URL = "https://painel.seedwave.pt/data/programs.json"
+PAINEL_LOCAL = os.path.join(ROOT, "..", "..", "painel", "data", "programs.json")
+
+
 def load_open():
-    """Открытые окна — отдельный ключ avisos.json, движок хроники его не трогает."""
-    p = os.path.join(ROOT, "_src", "_data", "avisos.json")
-    if not os.path.exists(p):
-        return []
-    return json.load(open(p, encoding="utf-8")).get("open", [])
+    """Открытые окна — ТОЛЬКО из единого источника правды: данные Табло (painel).
+    Своей копии сроков у apoios нет (решение Игоря 17.12.2026). Берём программы для компаний
+    со сроком, которые сегодня открыты или продлеваются; ссылка — на карточку Табло."""
+    import datetime, urllib.request
+    data = None
+    try:
+        with urllib.request.urlopen(PAINEL_URL, timeout=30) as r:
+            data = json.load(r)
+    except Exception as e:
+        print("painel недоступен по сети:", e)
+        if os.path.exists(PAINEL_LOCAL):
+            data = json.load(open(PAINEL_LOCAL, encoding="utf-8"))
+    if not data:
+        raise SystemExit("Нет данных Табло — сборку останавливаю, чтобы не показать старое")
+    today = datetime.date.today().isoformat()
+    out = []
+    for p in data.get("programs", []):
+        if p.get("status") == "closed" or not p.get("deadline"):
+            continue
+        if not set(p.get("audience", [])) & {"pme", "empresas"}:
+            continue
+        ext = (p.get("extension") or {}).get("until")
+        until = ext if ext and ext >= today else p["deadline"]
+        if until < today:
+            continue
+        t = p.get("title") or {}
+        out.append({"program": p["id"], "deadline": until + "T" + (p.get("deadlineTime") or "23:59") + ":00+00:00",
+                    "ext": bool(ext and ext >= today),
+                    "link": "https://painel.seedwave.pt/{lang}#" + p["id"],
+                    "title": {l: t.get(l) or p["name"] for l in ("pt", "en", "es", "ru", "de")}})
+    out.sort(key=lambda o: o["deadline"])
+    print("открытых окон из Табло:", len(out), [o["program"] for o in out])
+    return out
 
 
 def load_tenders_meta():
@@ -236,16 +275,17 @@ def home_body(lang, d, avisos, opens, meta):
     for op in opens:
         title = op["title"].get(lang, op["title"][LANGS[0]])
         until = op["deadline"]
-        days  = d["open"]["days"].replace("{until}", until)
+        days  = (d["open"]["ext"].replace("{date}", until[8:10] + "." + until[5:7] + "." + until[:4]) if op.get("ext")
+                 else d["open"]["days"].replace("{until}", until))
         out.append(f'''<div class="openrow">
   <span class="dot" aria-hidden="true"></span>
   <span><b>{d["open"]["now"]}:</b> {title} — {days}</span>
-  <a href="{local(op["link"], lang)}">{d["open"]["cta"]}</a>
+  <a href="{op_link(op["link"], lang)}">{d["open"]["cta"]}</a>
 </div>''')
 
-    first = opens[0]["link"] if opens else "/" + PAGES[0] + "/"
+    first = "https://painel.seedwave.pt/" + ("" if lang == "pt" else lang + "/") if opens else "/" + PAGES[0] + "/"
     out.append(f'''<div class="acts">
-  <a class="btn" href="{local(first, lang)}">{d["acts"]["primary"]}</a>
+  <a class="btn" href="{op_link(first, lang)}">{d["acts"]["primary"]}</a>
   <button class="btn ghost" id="shareCta" type="button">{d["acts"]["share"]}</button>
   <span class="copied" id="copied" hidden></span>
 </div>''')

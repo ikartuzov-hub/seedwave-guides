@@ -12,6 +12,8 @@ on:
     paths:
       - '_source/**'
   workflow_dispatch:
+  schedule:
+    - cron: '10 7 * * *'   # каждый день 07:10 UTC — после сверки Табло (06:41): «Открыто сейчас» из painel/data/programs.json
 
 permissions:
   contents: write

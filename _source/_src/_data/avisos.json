@@ -1,32 +1,7 @@
 {
  "_comment": "Хроника авизо. ПРАВИЛО: сюда попадает только Ур.1 — есть текст авизо или постановление JORAM. Анонсы без авизо (контур B сенсора) НЕ публикуются. Новая запись = один объект в начало массива. Движок не трогаем.",
- "_comment_open": "Открытые окна для витрины: программа, дедлайн (ISO с зоной), ссылка на гид. Закрылось — убрать запись.",
- "open": [
-  {
-   "program": "M2030-2026-35",
-   "deadline": "2026-11-20T17:00:00+00:00",
-   "link": "/madeira-horeca/",
-   "title": {
-    "pt": "Funcionamento 2030 – Transportes",
-    "en": "Funcionamento 2030 – Transport",
-    "es": "Funcionamento 2030 – Transportes",
-    "ru": "Funcionamento 2030 – транспорт",
-    "de": "Funcionamento 2030 – Transport"
-   }
-  },
-  {
-   "program": "M2030-2026-38",
-   "deadline": "2026-12-04T17:00:00+00:00",
-   "link": "/madeira-horeca/",
-   "title": {
-    "pt": "Funcionamento 2030 – Outros custos de funcionamento",
-    "en": "Funcionamento 2030 – Other operating costs",
-    "es": "Funcionamento 2030 – Otros costes de funcionamiento",
-    "ru": "Funcionamento 2030 – операционные расходы",
-    "de": "Funcionamento 2030 – Sonstige Betriebskosten"
-   }
-  }
- ],
+ "_comment_open": "НЕ ИСПОЛЬЗУЕТСЯ с 17.12.2026: открытые окна строятся из данных Табло (painel.seedwave.pt/data/programs.json). Сюда сроки не писать.",
+ "open": [],
  "entries": [
   {
    "date": "2026-10-30",

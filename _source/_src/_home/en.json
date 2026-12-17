@@ -17,7 +17,8 @@
  "open": {
   "now": "Open now",
   "days": "<span class=\"cnt days\" data-until=\"{until}\">·</span> days left",
-  "cta": "See conditions →"
+  "cta": "See conditions →",
+  "ext": "extended to {date}*"
  },
  "acts": {
   "primary": "What is open right now",
